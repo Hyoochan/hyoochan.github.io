@@ -1,9 +1,9 @@
 ---
-title : "Project : Making moxon antenna for Radio Meteor Observation"
+title : "Project : Making moxon antenna for Radio Meteor Observation [Failed]"
 description : "Making moxon antenna for Radio Meteor Observation"
 date : 2026-11-8
 categories : [Project, Hardware, RF]
-tags : [project, hardware, rf, antenna]
+tags : [project, hardware, rf, antenna, failed]
 ---
 
 # Project : Making moxon antenna for Radio Meteor Observation
@@ -51,3 +51,17 @@ I connected the moxon antenna to the SMA cable.
 
 Finally, I drilled the PVC Foam Board and attached it to the tripod.
 
+
+
+---
+
+
+## Trouble
+
+When I was testing this antenna and did some research and found serious problem.
+
+I was using 10~13 resources to make this antenna. And all of them was for Europe. (Because of GRAVES radar)
+Now I recognized it. I can't use this antenna on Korea.
+
+I researched more and recognized I can't even observe meteor radio on Korea.
+This is my big mistake and fail of my all RF projects.
