@@ -56,12 +56,11 @@ Finally, I drilled the PVC Foam Board and attached it to the tripod.
 ---
 
 
-## Trouble
+## But, I failed.
 
 When I was testing this antenna and did some research and found serious problem.
 
 I was using 10~13 resources to make this antenna. And all of them was for Europe. (Because of GRAVES radar)
 Now I recognized it. I can't use this antenna on Korea.
 
-I researched more and recognized I can't even observe meteor radio on Korea.
-This is my big mistake and fail of my all RF projects.
+I researched more and recognized I can't even observe meteor radio on Korea. This is big mistake.
